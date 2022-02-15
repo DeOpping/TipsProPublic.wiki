@@ -1,1 +1,1 @@
-Welcome to the TipsPro wiki!
+Welcome, this wiki is for TipsPro v2.0.0+
