@@ -1,8 +1,10 @@
-## **This is the default config.yml for TipsPro**
+**This is the default config.yml for TipsPro**
 * This page will be updated with the latest config
 * To see previous config versions, [click here](https://github.com/DeOpping/TipsProPublic/commits/main/config.yml)
-* Need help? Visit [Config Help](https://github.com/DeOpping/TipsProPublic/wiki/Config-Help)
 ***
+### Config Help
+***
+### Latest Default Config
 ```yml
 #
 # TipsPro
