@@ -15,4 +15,4 @@ These placeholders have a default value that you can change in the config.yml
 ***
 ### Applications
 Some applications for TipsPro placeholders:
-* A DeluxeMenus /toggle menu
+* A DeluxeMenus `/toggle` menu
