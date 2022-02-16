@@ -7,4 +7,4 @@
 * [Support via SpigotMC Discussions](https://www.spigotmc.org/threads/tipspro.541844/) _Do not use Spigot Reviews as support!_
 
 Navigate the wiki:
-> [Latest Default Config](https://github.com/DeOpping/TipsProPublic/wiki/Default-Config)
+> [Latest Default Config](https://github.com/DeOpping/TipsProPublic/wiki/Config)
