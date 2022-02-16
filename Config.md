@@ -6,6 +6,7 @@
 ***
 ### Hex Colors
 To use hex colors anywhere in the plugin messages, simply type #(hex) like so: `#123456`
+
 Example:
 ```yml
   tips:
