@@ -19,7 +19,7 @@ action-bar:
     - 'ab'
 ```
 Then players can use `/tips ab`, `/tips bar`, `/tips action`, or `/tips actionbar` to toggle action-bar tips
-To see the full action-bar configuration options, scroll down to here
+To see the full action-bar configuration options, scroll down to [here](https://github.com/DeOpping/TipsProPublic/wiki/Config#latest-default-config)
 ***
 ## Latest Default Config
 ```yml
