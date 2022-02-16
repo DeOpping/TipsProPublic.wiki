@@ -3,13 +3,20 @@
 * To see previous config versions, [click here](https://github.com/DeOpping/TipsProPublic/commits/main/config.yml)
 ***
 ## Config Help
+***
+### Hex Colors
+To use hex colors anywhere in the plugin messages, simply type #(hex) like so: `#123456`
+Example:
+```yml
+  tips:
+    - '%PREFIX% #123456HEX colors #800000supported on #FF00001.16+'
+```
+***
 ### Sub Commands
 Sub commands are whatever you want players to type to toggle tips for either action-bar or chat tips.
 Sub commands go here: /tips (sub-command)
 Say for example, you have the following in your config.yml:
 ```yml
-# To use HEX colors, you must be in 1.16+
-# Example: '#123456Hello!' in any message or tip!
 action-bar:
   toggle: true
   sub-commands:
